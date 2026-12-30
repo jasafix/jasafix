@@ -96,25 +96,47 @@ Hi, I'm **Dev.Zii** (`@jasafix`) — a programmer and security-minded engineer w
 
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/jasafix/routeros-scanning">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jasafix&repo=routeros-scanning&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8" alt="routeros-scanning" />
-  </a>
-  <a href="https://github.com/jasafix/mikhmonv7">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jasafix&repo=mikhmonv7&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8" alt="mikhmonv7" />
-  </a>
-</p>
-
-- **routeros-scanning** — Security assessment toolkit and research utilities for MikroTik RouterOS (Python).
-- **mikhmonv7** — MikroTik hotspot management customization (PHP).
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ routeros-scanning</h3>
+      <p>Security assessment toolkit and research utilities for MikroTik RouterOS — vulnerability analysis, WebFig/SSH auditing, and responsible-disclosure tooling.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/RouterOS-293239?style=flat-square" alt="RouterOS" />
+        <img src="https://img.shields.io/badge/Security_Tooling-DC2626?style=flat-square" alt="Security" />
+      </p>
+      <a href="https://github.com/jasafix/routeros-scanning"><img src="https://img.shields.io/badge/View_Repository-0e75b6?style=for-the-badge&logo=github&logoColor=white" alt="View routeros-scanning" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📡 mikhmonv7</h3>
+      <p>Customized MikroTik Hotspot Manager (MikhMon v7) — practical hotspot administration and RouterOS management tooling.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square" alt="MikroTik" />
+        <img src="https://img.shields.io/badge/Hotspot_Management-0ea5e9?style=flat-square" alt="Hotspot Management" />
+      </p>
+      <a href="https://github.com/jasafix/mikhmonv7"><img src="https://img.shields.io/badge/View_Repository-0e75b6?style=for-the-badge&logo=github&logoColor=white" alt="View mikhmonv7" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jasafix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=38BDF8" alt="jasafix GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasafix&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jasafix&theme=tokyonight" alt="Profile summary" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jasafix&theme=tokyonight" alt="GitHub stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jasafix&theme=tokyonight" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jasafix&theme=tokyonight" alt="Repositories per language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jasafix&theme=tokyonight&utcOffset=7" alt="Productive time" />
 </p>
 
 <p align="center">
@@ -123,22 +145,6 @@ Hi, I'm **Dev.Zii** (`@jasafix`) — a programmer and security-minded engineer w
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jasafix&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=3B82F6" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jasafix&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub trophies" />
-</p>
-
----
-
-## Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasafix/jasafix/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jasafix/jasafix/output/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/jasafix/jasafix/output/github-snake-dark.svg" />
-  </picture>
 </p>
 
 ---
