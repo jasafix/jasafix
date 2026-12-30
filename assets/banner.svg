@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Dev.Zii — jasafix profile banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="55%" stop-color="#0a1426"/>
+      <stop offset="100%" stop-color="#07101d"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.16"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1e3a5f" opacity="0.5"/>
+    </pattern>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Animated ambient glows -->
+  <circle cx="170" cy="70" r="210" fill="url(#cyanGlow)">
+    <animate attributeName="cx" values="170;280;170" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;120;70" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1040" cy="240" r="240" fill="url(#purpleGlow)">
+    <animate attributeName="cx" values="1040;930;1040" dur="16s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;190;240" dur="16s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Decorative rings -->
+  <g fill="none" stroke="#1d4ed8" stroke-opacity="0.28">
+    <circle cx="1085" cy="65" r="54"/>
+    <circle cx="1085" cy="65" r="74" stroke-dasharray="6 10">
+      <animateTransform attributeName="transform" type="rotate" from="0 1085 65" to="360 1085 65" dur="28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="115" cy="245" r="46"/>
+    <circle cx="115" cy="245" r="64" stroke-dasharray="4 9">
+      <animateTransform attributeName="transform" type="rotate" from="360 115 245" to="0 115 245" dur="24s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Corner brackets -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5">
+    <path d="M36 62 V36 H62"/>
+    <path d="M1164 62 V36 H1138"/>
+    <path d="M36 238 V264 H62"/>
+    <path d="M1164 238 V264 H1138"/>
+  </g>
+
+  <!-- Top accent line -->
+  <rect x="300" y="34" width="600" height="2" fill="url(#line)" rx="1">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Terminal hint -->
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#475569">
+    <text x="56" y="66">~/profile $ whoami</text>
+    <text x="1144" y="66" text-anchor="end">status: online</text>
+  </g>
+
+  <!-- Name -->
+  <text x="600" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="10" fill="url(#title)" filter="url(#softGlow)">DEV.ZII</text>
+
+  <!-- Handle / role line -->
+  <text x="600" y="176" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="17" letter-spacing="3" fill="#7dd3fc">@jasafix</text>
+
+  <!-- Role line -->
+  <text x="600" y="220" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2" fill="#94a3b8">
+    PROGRAMMER <tspan fill="#22d3ee">•</tspan> SECURITY RESEARCHER <tspan fill="#60a5fa">•</tspan> AI ENGINEER
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="5s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Tech line with blinking cursor -->
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#64748b">
+    <text x="600" y="262" text-anchor="middle">Laravel · PHP · Rust · Bun · TypeScript · Python · Linux · RouterOS · LLM / RAG / Agents</text>
+  </g>
+
+  <!-- Animated bottom waves -->
+  <g opacity="0.9">
+    <path d="M0 276 C 150 240 300 300 450 266 C 600 232 750 296 900 262 C 1050 228 1150 292 1200 270 L1200 300 L0 300 Z" fill="url(#wave)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-120 0;0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 288 C 180 258 320 302 480 278 C 640 254 800 300 960 274 C 1080 254 1160 292 1200 282 L1200 300 L0 300 Z" fill="#0ea5e9" opacity="0.08">
+      <animateTransform attributeName="transform" type="translate" values="0 0;80 0;0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
